@@ -7,7 +7,8 @@
 ASMRoner 是一款 Go 语言命令行工具，用于搜索、下载、同步 asmr.one 音声作品，并提供简易 Web 播放界面。
 
 > 🌐 衍生作品：[asmr.furina.in](https://asmr.furina.in) — 一个简洁干净的在线 ASMR 听音页面
-
+> 🌐 衍生作品：[asmr.one player](https://marketplace.visualstudio.com/items?itemName=fireinrain.asmr-one
+) — 将asmr.one 放入vscode，体验非凡
 ## 🚀 快速开始
 
 ### 1. 克隆并编译
