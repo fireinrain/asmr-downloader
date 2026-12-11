@@ -8,6 +8,8 @@ ASMRoner is a Go command-line tool for searching, downloading, and syncing ASMR 
 
 > 🌐 Derivative: [asmr.furina.in](https://asmr.furina.in) — a clean and simple online ASMR listening page
 
+> 🌐 Derivative: [asmr.one player](https://marketplace.visualstudio.com/items?itemName=fireinrain.asmr-one) — Bring ASMR.ONE into VS Code and enjoy a whole new listening experience!
+
 ## 🚀 Quick Start
 
 ### 1. Clone & Build
